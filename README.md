@@ -1,4 +1,5 @@
-
+Submitted for: ServiceHive – Inflx Social-to-Lead Agentic Workflow Assignment
+Candidate Name: Gv Tejeswar Reddy
 # AutoStream LangGraph Conversational Agent
 
 This project implements a LangGraph-based conversational AI workflow that converts social media queries into qualified SaaS leads.
